@@ -1,0 +1,51 @@
+{
+  "image_count": 1000,
+  "split_counts": {
+    "train": 900,
+    "test": 100
+  },
+  "unique_original_ids": 1000,
+  "all_copies_match_source": true,
+  "file_duplicate_groups": [],
+  "decoded_rgb_duplicate_groups": [],
+  "jpeg_metadata_keys": {
+    "info_jfif": 986,
+    "info_jfif_version": 986,
+    "info_jfif_unit": 986,
+    "info_jfif_density": 986,
+    "info_dpi": 4,
+    "info_comment": 4
+  },
+  "phash_bits": 63,
+  "candidate_threshold": 12,
+  "candidate_pair_count": 3169,
+  "cross_split_candidate_pair_count": 477,
+  "patient_identity": "unknown; no patient linkage provided in local annotations or mapping",
+  "polyp_identity": "unknown; no polyp linkage provided in local annotations or mapping",
+  "split_method": "Shuffle sorted sample IDs with Python random.Random(seed); first 900 train, last 100 test",
+  "limitation": "Perceptual similarity is a screening heuristic. It cannot prove or exclude shared patients, procedures, or polyps. Counts are candidate pairs, not numbers of patients or polyps.",
+  "visual_reviewed_near_duplicate_pairs": [
+    {
+      "id_a": "kvasir_0596",
+      "id_b": "kvasir_0972",
+      "cross_split": "True",
+      "visual_review": "near_identical_scene; same visible lesion and surrounding details"
+    },
+    {
+      "id_a": "kvasir_0530",
+      "id_b": "kvasir_0755",
+      "cross_split": "False",
+      "visual_review": "near_identical_scene; same visible lesion and surrounding details"
+    },
+    {
+      "id_a": "kvasir_0182",
+      "id_b": "kvasir_0763",
+      "cross_split": "False",
+      "visual_review": "near_identical_scene; same visible lesion and surrounding details"
+    }
+  ],
+  "screening_method": "63-bit DCT perceptual hash on grayscale 32x32; all 499500 pairs compared; candidates distance <=12; candidates ranked by RMSE on RGB 128x128 thumbnails. These thresholds are screening choices, not validated identity classifiers.",
+  "source_reference": "https://arxiv.org/html/1911.07069 (dataset description, section 3; 1000 images does not establish 1000 distinct patients or polyps)",
+  "review_scope": "Three closest pairs visually reviewed as near-identical scenes. Other candidate rows are unconfirmed and can be false positives. Similarity screening can miss different views of the same polyp or patient.",
+  "conclusion": "Image-level random split; patient and polyp independence cannot be established. At least one near-identical scene pair crosses train/test."
+}

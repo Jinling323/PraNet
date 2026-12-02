@@ -1,0 +1,5 @@
+snapshots/
+*.pth
+*.pt
+*.ckpt
+*.safetensors
