@@ -8,4 +8,4 @@ maxDice/maxIoU: maximum of the image-mean threshold curve.
 MAE: mean pixelwise absolute error of each continuous normalized map, then mean across images; no thresholding.
 Constant prediction maps normalize to zero.
 Only Dice/IoU/MAE are evaluated; other MATLAB metrics are not included.
-meanDic:0.908070; meanIoU:0.852555; maxDice:0.913454; maxIoU:0.859772; MAE:0.025601
+meanDic:0.921655; meanIoU:0.868790; maxDice:0.929664; maxIoU:0.879494; MAE:0.021460

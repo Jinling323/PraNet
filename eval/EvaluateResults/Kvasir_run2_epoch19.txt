@@ -1,0 +1,11 @@
+Images: 100
+Predictions: /home/mmslab/Desktop/jialing/115課程/醫學影像/PraNet/results/PraNet/Kvasir
+Ground truth: /home/mmslab/Desktop/jialing/115課程/醫學影像/PraNet/data/TestDataset/Kvasir/masks
+GT > 128; per-image min/max normalization; prediction >= threshold.
+Thresholds: 256 values from 1 to 0 (inclusive).
+meanDic/meanIoU: mean across images and thresholds.
+maxDice/maxIoU: maximum of the image-mean threshold curve.
+MAE: mean pixelwise absolute error of each continuous normalized map, then mean across images; no thresholding.
+Constant prediction maps normalize to zero.
+Only Dice/IoU/MAE are evaluated; other MATLAB metrics are not included.
+meanDic:0.908832; meanIoU:0.853466; maxDice:0.915616; maxIoU:0.860775; MAE:0.026669

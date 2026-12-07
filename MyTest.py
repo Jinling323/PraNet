@@ -11,7 +11,7 @@ project_root = Path(__file__).resolve().parent
 parser = argparse.ArgumentParser()
 parser.add_argument('--testsize', type=int, default=352, help='testing size')
 parser.add_argument('--pth_path', type=str,
-                    default=str(project_root / 'snapshots/KvasirSEG/PraNet-99.pth'))
+                    default=str(project_root / 'snapshots/KvasirSEG/PraNet-19.pth'))
 opt = parser.parse_args()
 
 for _data_name in ['Kvasir']:
